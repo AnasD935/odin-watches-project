@@ -1,6 +1,20 @@
+* {
+    font-family: 'Roboto';
+}
+
 body {
     padding: 0px;
     margin: 0px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+p {
+    font-weight: bold;
+    color: #1F2937;
 }
 
 ul {
@@ -13,7 +27,6 @@ ul {
 
 .part1 {
     background: #1F2937;
-    font-family: 'Roboto';
     color: white;
     height: 500px;
     border: none;
@@ -58,4 +71,34 @@ ul {
     border: none;
     justify-content: center;
     align-items: center;
+}
+.part2 { 
+    display: flex;
+    flex-direction: column;
+    height: 370px;
+    padding-bottom: 60px;
+}
+
+.imgList {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.w1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    border: 9px solid #3882F6;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.5)
+}
+
+.icon {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    flex-wrap: wrap;
+    flex-basis: 220px;
+    
 }
