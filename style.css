@@ -1,0 +1,61 @@
+body {
+    padding: 0px;
+    margin: 0px;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    padding: 0px;
+    margin: 0px;
+}
+
+.part1 {
+    background: #1F2937;
+    font-family: 'Roboto';
+    color: white;
+    height: 500px;
+    border: none;
+}
+
+.header {
+    display: flex;
+    height: 60px;
+    padding: 20px;
+    padding-inline: 80px;
+    font-weight: bold;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 24px;
+}
+
+.bottom {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.sign {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 80px;
+    gap: 10px;
+    flex-wrap: wrap;
+    flex-basis: 400px;
+}
+
+.signUP {
+    display: flex;
+    width: 100px;
+    height: 40px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 10px;
+    background: #3882F6;
+    border: none;
+    justify-content: center;
+    align-items: center;
+}
